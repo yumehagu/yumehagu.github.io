@@ -93,12 +93,13 @@ h3{font-size:18px;margin:0 0 .4em;color:var(--navy)}
 .sign{display:flex;align-items:center;gap:14px;margin-top:24px;padding-top:18px;border-top:1px solid var(--line);font-weight:700;color:var(--navy);font-size:17px}
 .sign small{display:block;font-size:12.5px;color:var(--sub);font-weight:500}
 .avatar{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none}
-@media (max-width:760px){.more{display:none}.more.open{display:block}.more-btn{display:inline-block}}
+.more{display:none}.more.open{display:block}.more-btn{display:inline-block}
 .message .big{font-size:clamp(19px,2.6vw,23px);font-weight:700;color:var(--navy);line-height:1.7;margin:0 0 1em}
 .message .msg-key b{font-size:1.08em;color:var(--navy)}
 .collage{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .collage img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px}
 .collage img:first-child{grid-column:span 2;aspect-ratio:16/10}
+@media (min-width:821px){.about-grid .collage img:not(:first-child){aspect-ratio:4/5}}
 
 /* 写真の帯 */
 .band{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px}
