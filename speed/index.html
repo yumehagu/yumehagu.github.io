@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>あきたスピード塾｜秋田市のスピードトレーニングスクール（小2〜中3）</title>
+<meta name="description" content="秋田市の小学2年生〜中学3年生を対象に、スピードトレーニング（SAQ）・コーディネーション・ライフキネティックを行う専門スクールです。脳と身体の両面からアプローチし、競技で活きる運動能力を高めます。月曜日に外旭川のVamosで開催。無料体験あり。">
+<meta property="og:title" content="あきたスピード塾｜より速く、もっと自由に動ける身体へ。">
+<meta property="og:description" content="小2〜中3｜月曜日｜秋田市外旭川 Vamos。初めての方は無料体験から。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yumehagu.net/speed/">
+<meta property="og:image" content="https://yumehagu.net/speed/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.png">
+<link rel="canonical" href="https://yumehagu.net/speed/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Barlow+Condensed:wght@600;700&display=swap">
+<!-- 空き状況・体験日・満席の案内はこのページに書かない（フォームだけを更新すれば済むようにするため） -->
+<style>
+:root{
+  color-scheme:light;
+  --blue:#0f3fae; --deep:#0a2a78; --sky:#e6f2fc; --yellow:#ffd91f;
+  --ink:#121c33; --muted:#4c5871; --rule:#d3dfed; --on:#dbe7ff;
+  --jp:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
+  --en:"Barlow Condensed","Arial Narrow",sans-serif;
+  --gutter:clamp(16px,4vw,40px); --r:10px;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#fff;color:var(--ink);font:400 1rem/1.85 var(--jp);-webkit-text-size-adjust:100%}
+img{display:block;width:100%;height:auto}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+p,li{text-wrap:pretty}
+ul,ol{list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.wrap{max-width:1120px;margin-inline:auto;padding-inline:var(--gutter)}
+.sec{padding-block:clamp(60px,8vw,96px)}
+.nw{display:inline-block}
+h2{font-weight:900;font-size:clamp(1.5rem,3.2vw,2.15rem);line-height:1.45}
+h3{font-weight:700;font-size:1.15rem;line-height:1.5}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:8px 28px;border-radius:var(--r);background:var(--yellow);color:var(--ink);font-weight:700;line-height:1.4;text-decoration:none}
+.btn:hover{background:#ffe562}
+
+header{background:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:80px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:64px;flex:none}
+header b{font-weight:900;font-size:clamp(1.2rem,2vw,1.5rem);letter-spacing:-.02em;color:var(--blue);white-space:nowrap;transform:skewX(-14deg)}
+header nav{display:flex;align-items:center;gap:clamp(16px,2.2vw,30px)}
+header a{font-size:.9rem;font-weight:500;padding-block:10px;white-space:nowrap}
+header a.pc{text-decoration:none}
+header a.pc:hover{color:var(--blue);text-decoration:underline;text-underline-offset:6px}
+header a.go,header a.go:hover{padding:9px 20px;border-radius:var(--r);background:var(--yellow);color:var(--ink);font-weight:700;text-decoration:none}
+header a.go:hover{background:#ffe562}
+@media (max-width:920px){header a.pc{display:none}}
+
+.hero{display:grid;grid-template-columns:max(41.67%,calc(50% - 90px)) minmax(0,1fr);background:var(--blue);color:#fff}
+.hero img{height:100%;min-height:520px;object-fit:cover;object-position:100% 50%}
+.hero-t{display:grid;align-content:center;justify-items:start;gap:22px;padding:56px clamp(24px,4vw,56px) 56px max(var(--gutter),calc((100vw - 1120px)/2 + var(--gutter)))}
+h1{font-weight:900;font-size:clamp(1.9rem,3vw,2.9rem);line-height:1.3}
+h1{white-space:nowrap}
+.intro h2 .nw:first-child{margin-left:-.45em;white-space:nowrap}
+.hero p{color:var(--on)}
+.hero p.key{color:#fff;font-weight:700;font-size:1.1rem;line-height:1.7}
+
+.facts{background:var(--deep);color:#fff}
+.facts dl{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:16px 32px;padding-block:22px}
+dt{font-size:.82rem;color:#b5c9f5}
+.facts dt{line-height:1.6}
+.facts dd{font-weight:700;line-height:1.55}
+
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px)}
+.intro p{margin-top:16px;color:var(--muted)}
+.three li{padding-block:18px;border-top:1px solid var(--rule)}
+.three li:last-child{border-bottom:1px solid var(--rule)}
+.three h3{color:var(--blue);font-size:1.3rem;font-weight:900}
+.three p{margin:2px 0 0}
+
+.lkb{display:grid;grid-template-columns:auto 1fr minmax(0,38%);gap:clamp(20px,3vw,36px);align-items:center;margin-top:clamp(36px,5vw,60px);border:1px solid var(--rule);border-radius:var(--r);padding:clamp(20px,3vw,36px)}
+.lkb .logo{width:clamp(88px,10vw,124px)}
+.lkb .pic{border-radius:6px;aspect-ratio:16/10;object-fit:cover}
+.lkb .en{font-family:var(--en);font-weight:700;font-size:1.6rem;line-height:1.2;color:var(--blue)}
+.lkb sup{font-size:.55em}
+.lkb p{margin-top:8px;color:var(--muted)}
+.lkb p.who{color:var(--ink);font-weight:700}
+.lkb a{display:inline-block;margin-top:8px;padding-block:8px;color:var(--blue);font-weight:700;text-underline-offset:4px}
+@media (max-width:700px){.lkb{grid-template-columns:auto 1fr;gap:0 16px}.lkb .logo{width:72px}.lkb>div{display:contents}.lkb p,.lkb a,.lkb .pic{grid-column:1/-1}.lkb p{margin-top:12px}.lkb a{justify-self:start}.lkb .pic{margin-top:10px}}
+.sky{background:var(--sky)}
+.part+.part{margin-top:clamp(56px,7vw,88px)}
+.part-h{display:grid;grid-template-columns:1fr 1fr;gap:10px clamp(28px,5vw,72px);align-items:end;margin-bottom:26px}
+.part-h p{color:var(--muted)}
+.ph{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ph img{border-radius:var(--r);height:100%;object-fit:cover;aspect-ratio:16/9}
+.part-h p.lab{color:var(--blue);font-weight:700;line-height:1.5;margin-bottom:8px}
+.lab b{font-family:var(--en);font-size:1.5rem;margin-right:10px;vertical-align:-.06em}
+.final p.wish{color:#fff;font-weight:700;font-size:1.1rem;line-height:1.9}
+.final p.small{font-size:.9rem}
+
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.way{border:1px solid var(--rule);border-radius:var(--r);padding:26px 24px}
+.way.first{background:var(--blue);border-color:var(--blue);color:#fff}
+.way .yen{font-family:var(--en);font-weight:700;font-size:2.5rem;line-height:1.2;margin-top:6px}
+.way .yen small{font-family:var(--jp);font-size:1rem;margin-left:3px}
+.way .sub{font-size:.9rem;font-weight:500;line-height:1.6}
+.way p:last-of-type{margin-top:12px;margin-bottom:20px;color:var(--muted);font-size:.95rem}
+.way.first p:last-of-type{color:var(--on)}
+.way{display:flex;flex-direction:column}
+.way .btn{margin-top:auto;width:100%}
+.btn.line{background:#fff;border:2px solid var(--blue);color:var(--blue)}
+.btn.line:hover{background:var(--sky)}
+.note{margin-top:20px;color:var(--muted);font-size:.95rem}
+
+.info{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px)}
+.info h3{font-size:1.25rem;font-weight:900;margin-bottom:12px}
+.cls{display:grid;grid-template-columns:auto 1fr auto;gap:0 16px;align-items:center;border-top:1px solid #b9d0e8;padding-block:14px;line-height:1.5}
+.cls:last-of-type{border-bottom:1px solid #b9d0e8}
+.cls b{font-family:var(--en);font-size:1.5rem;color:var(--blue)}
+.cls .t{font-family:var(--en);font-weight:700;font-size:1.4rem;white-space:nowrap}
+.info p{margin-top:12px;color:var(--muted)}
+.info p.strong{margin-top:0;color:var(--ink);font-weight:700}
+.info ul{margin-top:0}
+.info li{padding-left:1.1em;text-indent:-1.1em}
+.info li::before{content:"・"}
+.gap{margin-top:32px}
+.info a{color:var(--blue);font-weight:700;text-underline-offset:4px;display:inline-block;padding-block:8px}
+
+.final{background:var(--blue);color:#fff}
+.final .wrap{display:grid;gap:18px;justify-items:start}
+.final p{color:var(--on)}
+footer{background:var(--deep);color:#c5d4f4;font-size:.875rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:4px 24px;padding-block:24px}
+footer a{padding-block:8px;color:#fff}
+footer span{padding-block:8px}
+.bar{display:none}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr}
+  .hero img{order:-1;min-height:0;height:auto;aspect-ratio:16/9;object-position:100% 50%}
+  .hero-t{padding:30px var(--gutter) 34px;gap:14px}
+  h1{font-size:min(2.6rem,9vw)}
+  .facts dl{grid-template-columns:1fr 1fr}
+  .intro,.part-h,.info{grid-template-columns:1fr}
+  .ways{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:.97rem;line-height:1.8;padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
+  h2{font-size:min(1.5rem,6.5vw)}
+  .ph{grid-template-columns:1fr;gap:0}
+  .ph img:first-child{width:calc(100% + 2*var(--gutter));max-width:none;margin-inline:calc(-1*var(--gutter));border-radius:0;aspect-ratio:3/2}
+  .ph img:last-child{width:66%;justify-self:end;margin-top:-26px;border:4px solid var(--sky);position:relative}
+  .hero .btn,.final .btn{display:none}
+  .bar{display:block;position:fixed;inset:auto 0 0;z-index:9;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));background:var(--deep)}
+  .bar .btn{display:flex;min-height:50px}
+}
+</style>
+</head>
+<body>
+
+<header><div class="wrap"><div class="brand"><img src="img/logo.png" width="240" height="240" alt=""><b>あきたスピード塾</b></div><nav aria-label="メニュー"><a class="pc" href="#feature">スクールの特徴</a><a class="pc" href="#training">トレーニング</a><a class="pc" href="#price">料金・クラス</a><a href="https://www.instagram.com/speed_akita/">Instagram</a><a class="pc go" href="https://forms.gle/4BuPyBt6DjYmitXM9">無料体験</a></nav></div></header>
+
+<main>
+<section class="hero">
+  <div class="hero-t">
+    <h1>より速く、<br>もっと自由に<br>動ける身体へ。</h1>
+    <p class="key">脳と身体の両面からアプローチし、競技で活きる運動能力を高める専門スクール。</p>
+    <p>作業療法士・ライフキネティックトレーナーが、少人数制で一人ひとりの発育・発達や競技レベルに合わせた指導を行います。</p>
+    <a class="btn" href="https://forms.gle/4BuPyBt6DjYmitXM9">無料体験・お申し込みはこちら</a>
+  </div>
+  <img src="img/dash.jpg" width="1400" height="700" alt="コーンの横から一斉にスタートを切る子どもたち">
+</section>
+
+<section class="facts" aria-label="スクールの概要"><div class="wrap"><dl>
+  <div><dt>対象</dt><dd>小学2年生〜<span class="nw">中学3年生</span></dd></div>
+  <div><dt>曜日</dt><dd>月曜日</dd></div>
+  <div><dt>会場</dt><dd>Vamos<span class="nw">（秋田市外旭川）</span></dd></div>
+  <div><dt>定員</dt><dd>各クラス8名</dd></div>
+</dl></div></section>
+
+<section class="sec" id="feature"><div class="wrap intro">
+  <div>
+    <h2><span class="nw">「見る・判断する・動く」を</span><span class="nw">一体で鍛えます</span></h2>
+    <p>スポーツでは、速く走る力だけでなく、状況を把握し、判断した動きを素早く正確に実行する力が求められます。</p>
+    <p>あきたスピード塾では、3つのトレーニング手法を組み合わせ、競技で活きる運動能力を高めます。</p>
+    <p>サッカー・野球・バスケットボール・ラグビーなど、さまざまな競技に取り組む子どもたちが参加しています。</p>
+  </div>
+  <ul class="three">
+    <li><h3>SAQトレーニング</h3><p>スピード・敏捷性・素早い動き出しを高める。</p></li>
+    <li><h3>コーディネーション<span class="nw">トレーニング</span></h3><p>全身を連動させ、自分の身体を思い通りに操る力を高める。</p></li>
+    <li><h3>ライフキネティック</h3><p>運動と認知課題を組み合わせ、脳と身体の連動を促す。</p></li>
+  </ul>
+</div>  <div class="wrap"><div class="lkb">
+    <img class="logo" src="img/lifekinetik.jpg" width="522" height="601" alt="Life Kinetik">
+    <div>
+      <h3 class="en">Life Kinetik<sup>®</sup></h3>
+      <p>ライフキネティックは、身体の動きと脳への刺激を組み合わせた、ドイツ発祥のトレーニングメソッドです。</p>
+      <p class="who">あきたスピード塾では、作業療法士・<span class="nw">ライフキネティックトレーナーが指導します。</span></p>
+      <a href="https://lifekinetik.jp/about/" target="_blank" rel="noopener">ライフキネティックについて詳しく見る</a>
+    </div>
+    <img class="pic" src="img/lk_class.jpg" width="1000" height="625" alt="ボールを使い、指導者を見ながら動く子どもたち" loading="lazy">
+  </div></div>
+</section>
+
+<section class="sec sky" id="training"><div class="wrap">
+  <div class="part">
+    <div class="part-h"><div><p class="lab"><b>01</b>スピード・アジリティ</p><h2>一歩目の速さと、<br>動きの質を高める。</h2></div><p>走る・止まる・方向を変える・加速する。スポーツに欠かせない動きの質を高め、競技の中でスピードを発揮できる身体を育てます。</p></div>
+    <div class="ph">
+      <img src="img/race.jpg" width="1000" height="563" alt="競走で笑顔を見せながらコーンにタッチする男の子">
+      <img src="img/cone.jpg" width="1000" height="563" alt="左右のコーンを同時に回る2人の男の子">
+    </div>
+  </div>
+  <div class="part">
+    <div class="part-h"><div><p class="lab"><b>02</b>認知・判断・身体操作</p><h2>状況に応じて、<br>自分の身体を使いこなす。</h2></div><p>相手の動きや周囲の状況を捉え、素早く判断する。接触や急な方向転換にも対応できるよう、動きの引き出しを増やしていきます。</p></div>
+    <div class="ph">
+      <img src="img/step.jpg" width="1000" height="657" alt="色とりどりのマーカーの間をステップで進む子どもたち" loading="lazy">
+      <img src="img/push.jpg" width="1000" height="563" alt="低い姿勢で肩を押し合う2人" loading="lazy">
+    </div>
+  </div>
+  <div class="part">
+    <div class="part-h"><div><p class="lab"><b>03</b>身体機能・コンディショニング</p><h2>高いパフォーマンスを支える<br>身体の土台をつくる。</h2></div><p>柔軟性・可動性・安定性・筋力・持久力など、競技力を支える身体機能を高めます。怪我の予防も意識しながら、発育・発達に合わせた身体づくりに取り組みます。</p></div>
+    <div class="ph">
+      <img src="img/mat.jpg" width="1000" height="563" alt="マットの上で身体づくりの運動をする子どもたち" loading="lazy">
+      <img src="img/core.jpg" width="1000" height="563" alt="手をついて進む運動に取り組む子どもたち" loading="lazy">
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="price"><div class="wrap">
+  <h2><span class="nw">参加方法は</span><span class="nw">3つあります</span></h2>
+  <div class="ways">
+    <div class="way first"><h3>無料体験</h3><p class="yen">0<small>円</small></p><p class="sub">お一人様1回</p><p>初めての方は、まずは無料体験からご参加ください。保護者の方もご見学いただけますので、実際のトレーニング内容やスクールの雰囲気をご確認ください。</p><a class="btn" href="https://forms.gle/4BuPyBt6DjYmitXM9">無料体験を申し込む</a></div>
+    <div class="way"><h3>月会員（月3回）</h3><p class="yen">6,600<small>円／月</small></p><p class="sub">入会金 5,500円</p><p>継続してトレーニングに取り組みたい方向けです。</p><a class="btn line" href="https://forms.gle/4BuPyBt6DjYmitXM9">月会員を申し込む</a></div>
+    <div class="way"><h3>3回参加</h3><p class="yen">7,700<small>円</small></p><p>チームや他の習い事と両立したい方、ご自分のペースで続けたい方におすすめです。</p><a class="btn line" href="https://forms.gle/4BuPyBt6DjYmitXM9">3回参加を申し込む</a></div>
+  </div>
+  <p class="note">どの参加方法も、同じお申し込みフォームの「参加区分」からお選びいただけます。空き状況もフォームでご確認ください。</p>
+</div></section>
+
+<section class="sec sky"><div class="wrap info">
+  <div>
+    <h3>クラスと時間（月曜日）</h3>
+    <div class="cls"><b>U12</b><span>小学2年生〜<span class="nw">小学6年生</span></span><span class="t">17:30〜18:35</span></div>
+    <div class="cls"><b>U15</b><span>小学5年生〜<span class="nw">中学3年生</span></span><span class="t">18:50〜19:55</span></div>
+    <p>小学5・6年生は、どちらのクラスにも参加できます。体格や運動経験、ご都合に合わせてお選びください。</p>
+  </div>
+  <div>
+    <h3>会場</h3>
+    <p class="strong">Vamos</p>
+    <p class="strong">秋田市外旭川八柳2-5-33</p>
+    <a href="https://maps.app.goo.gl/tbi9PSZKKmEyp2V28">Googleマップで見る</a>
+    <h3 class="gap">持ち物</h3>
+    <ul><li>室内用の運動靴（ランニングシューズ推奨）</li><li>動きやすい服装</li><li>飲み物</li></ul>
+  </div>
+</div></section>
+
+<section class="sec final"><div class="wrap">
+  <h2>自分の可能性を広げる、<br>新たな一歩を。</h2>
+  <p class="wish">もっと速く走りたい。<br>もっと自由に身体を動かしたい。<br>競技の中で自分の力を発揮したい。</p>
+  <p>まずは、あきたスピード塾のトレーニングを体験してみてください。</p>
+  <a class="btn" href="https://forms.gle/4BuPyBt6DjYmitXM9">無料体験・お申し込みはこちら</a>
+  <p class="small">体験日・空き状況は<span class="nw">お申し込みフォームで</span><span class="nw">ご確認いただけます。</span></p>
+</div></section>
+</main>
+
+<footer><div class="wrap"><a href="https://yumehagu.net/">一般社団法人ゆめはぐプロジェクト</a><a href="https://www.instagram.com/speed_akita/">Instagram（speed_akita）</a></div></footer>
+<div class="bar"><a class="btn" href="https://forms.gle/4BuPyBt6DjYmitXM9">無料体験・お申し込みはこちら</a></div>
+</body>
+</html>
