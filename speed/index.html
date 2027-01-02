@@ -57,7 +57,7 @@ header a.pc{text-decoration:none}
 header a.pc:hover{color:var(--blue);text-decoration:underline;text-underline-offset:6px}
 header a.go,header a.go:hover{padding:9px 20px;border-radius:var(--r);background:var(--yellow);color:var(--ink);font-weight:700;text-decoration:none}
 header a.go:hover{background:#ffe562}
-@media (max-width:920px){header a.pc{display:none}}
+@media (max-width:1000px){header a.pc{display:none}}
 
 .hero{display:grid;grid-template-columns:max(41.67%,calc(50% - 90px)) minmax(0,1fr);background:var(--blue);color:#fff}
 .hero img{height:100%;min-height:520px;object-fit:cover;object-position:100% 50%}
@@ -129,6 +129,15 @@ dt{font-size:.82rem;color:#b5c9f5}
 .gap{margin-top:32px}
 .info a{color:var(--blue);font-weight:700;text-underline-offset:4px;display:inline-block;padding-block:8px}
 
+.faq{max-width:820px;margin-top:28px}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq details:first-of-type{border-top:1px solid var(--rule)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 44px 18px 0;font-weight:700;line-height:1.6;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:8px;top:50%;transform:translateY(-50%);font-family:var(--en);font-weight:600;font-size:1.7rem;line-height:1;color:var(--blue)}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq details p{padding-bottom:20px;color:var(--muted)}
+.faq .tag{display:inline-block;margin-right:10px;padding:1px 10px;border-radius:6px;background:var(--sky);color:var(--blue);font-size:.82rem}
 .final{background:var(--blue);color:#fff}
 .final .wrap{display:grid;gap:18px;justify-items:start}
 .final p{color:var(--on)}
@@ -161,7 +170,7 @@ footer span{padding-block:8px}
 </head>
 <body>
 
-<header><div class="wrap"><div class="brand"><img src="img/logo.png" width="240" height="240" alt=""><b>あきたスピード塾</b></div><nav aria-label="メニュー"><a class="pc" href="#feature">スクールの特徴</a><a class="pc" href="#training">トレーニング</a><a class="pc" href="#price">料金・クラス</a><a href="https://www.instagram.com/speed_akita/">Instagram</a><a class="pc go" data-ft="speed_header" href="https://forms.gle/4BuPyBt6DjYmitXM9">無料体験</a></nav></div></header>
+<header><div class="wrap"><div class="brand"><img src="img/logo.png" width="240" height="240" alt=""><b>あきたスピード塾</b></div><nav aria-label="メニュー"><a class="pc" href="#feature">スクールの特徴</a><a class="pc" href="#training">身につく力</a><a class="pc" href="#price">料金・クラス</a><a class="pc" href="#faq">よくある質問</a><a href="https://www.instagram.com/speed_akita/">Instagram</a><a class="pc go" data-ft="speed_header" href="https://forms.gle/4BuPyBt6DjYmitXM9">無料体験</a></nav></div></header>
 
 <main>
 <section class="hero">
@@ -256,6 +265,16 @@ footer span{padding-block:8px}
   </div>
 </div></section>
 
+<section class="sec" id="faq"><div class="wrap">
+  <h2>よくある質問</h2>
+  <div class="faq">
+    <details><summary>保護者の見学はできますか？</summary><p>はい。いつでもご見学いただけます。会場はエアコン完備です。</p></details>
+    <details><summary><span class="tag">3回参加</span>どのように利用できますか？</summary><p>3回分のチケットのような形で、ご都合のよい日にご参加いただけます。有効期間はありません。<br>参加希望日は、お申し込み後にお送りする受付メールへの返信でご連絡ください。当日のご連絡も可能ですが、各回2名までのため、定員に達している場合はご参加いただけません。</p></details>
+    <details><summary><span class="tag">月会員</span>欠席したときの振替や、休会はできますか？</summary><p>年2回（9月・3月ごろ）、振替日を設けています。ケガなどで長期間お休みされる場合は、1か月単位の休会制度もご利用いただけます。</p></details>
+    <details><summary>雨や雪で中止になることはありますか？</summary><p>全天候型の屋内施設で開催しているため、天候による中止は基本的にありません。</p></details>
+    <details><summary>夏休みや冬休みだけの参加はできますか？</summary><p>例年、夏休みと冬休みに短期強化スクールを開催しており、会員以外の方もご参加いただけます。詳細は、<span class="nw">夏は7月初旬、</span><span class="nw">冬は12月初旬までに、</span>ホームページやInstagramでお知らせします。</p></details>
+  </div>
+</div></section>
 <section class="sec final"><div class="wrap">
   <h2>自分の可能性を広げる、<br>新たな一歩を。</h2>
   <p class="wish">もっと速く走りたい。<br>もっと自由に身体を動かしたい。<br>競技の中で自分の力を発揮したい。</p>
